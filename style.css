@@ -1,0 +1,135 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-image: url("https://img.freepik.com/free-psd/3d-rendering-questions-background_23-2151455632.jpg");
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+#quiz {
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 700px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  backdrop-filter: blur(8px);
+  text-align: center;
+}
+
+#question {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.option-btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  margin: 8px 0;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.option-btn:hover {
+  transform: scale(1.05);
+}
+
+.correct {
+  background-color: #28a745 !important;
+  color: white;
+}
+
+.wrong {
+  background-color: #dc3545 !important;
+  color: white;
+}
+
+#next-btn {
+  margin-top: 15px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  background: #ffcc00;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#next-btn:hover {
+  transform: scale(1.05);
+  background: #ffdd33;
+}
+
+/* HUD */
+#hud {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+#progress-container {
+  width: 100%;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+#progress-bar {
+  height: 12px;
+  width: 100%;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  transition: width 1s linear;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* keey code here  */
+/* // src/api.js
+const API_BASE_URL = 'http://localhost:5000/api'; // Match your backend port
+
+export const fetchReviews = async () => {
+  try {
+    const response = await fetch(`${API_BASE_URL}/performance_reviews`);
+    if (!response.ok) throw new Error('Network response was not ok');
+    return await response.json();
+  } catch (error) {
+    console.error('Failed to fetch reviews:', error);
+    throw error;
+  }
+};
+
+export const createReview = async (reviewData) => {
+  try {
+    const response = await fetch(`${API_BASE_URL}/performance_reviews`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(reviewData),
+    });
+    if (!response.ok) throw new Error('Failed to create review');
+    return await response.json();
+  } catch (error) {
+    console.error('Failed to create review:', error);
+    throw error;
+  }
+}; */
